@@ -1,0 +1,36 @@
+:root{
+    --cl-1:#fff;
+}
+@font-face {
+    font-family: "Almendra";
+    src: url(../assets/fonts/Almendra-Regular.ttf);
+}
+
+*{
+    font-family: "Almendra";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(../assets/img/patron-estrellas-concepto.jpg);
+    padding: 2em;
+}
+
+header{
+    text-align: center;
+}
+
+header, div, footer, aside{
+    background: var(--cl-1);
+}
+main{
+    margin: 2em 0;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 1em;
+}

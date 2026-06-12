@@ -1,0 +1,60 @@
+:root{
+    --cl-1:#fff;
+    --cl-2:#e0e0e0;
+    --cl-3:#5f5f5f;
+    --cl-4:#cfcfcf9a;
+    --cl-5:#cfcfcf5b;
+    --cl-6:#141414;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Work Sans", sans-serif;
+    color: var(--cl-6);
+}
+body{
+    background-image: url("img/wickedbackground.png");
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+    max-width: 1200px;
+
+    margin: 2em;
+}
+main, aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.5em;
+
+    backdrop-filter: blur(16px) saturate(180%);
+    background-color: var(--cl-4);
+    border: 1px solid var(--cl-5);
+    border-radius: 1em;
+}
+
+aside{
+    max-width: 200px;
+}
+
+input{
+    padding: 0.25em;
+}
+
+#colorFavorito{
+    padding: 0;
+    margin: 0;
+    width: 50%;
+}
+
+aside > section{
+    display: flex;
+    flex-direction: column;
+
+        input, article{
+        margin: 1em 0;
+    }
+}
+
+

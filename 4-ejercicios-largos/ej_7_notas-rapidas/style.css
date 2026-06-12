@@ -1,0 +1,141 @@
+:root{
+    --cl-1:#1E152A;
+    --cl-2:#064789;
+    --cl-3:#4b8ba5;
+    --cl-4:#63b2d6;
+    --cl-5:#F7F7F2;
+    --cl-6:#EA526F;
+}
+
+@font-face {
+    font-family: PlaywriteGBS;
+    src: url(fonts/PlaywriteGBS-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: Nunito;
+    src: url(fonts/Nunito-VariableFont_wght.ttf);
+}
+
+*{
+    font-family: Nunito;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1{font-family: PlaywriteGBS;}
+
+html,body{
+    background: var(--cl-5);
+    color: var(--cl-1);
+}
+html{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    
+    padding: 2em 0;
+    gap: 2em;
+}
+
+header,main{
+    max-width: 900px;
+}
+
+header{
+    
+    text-align: left;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.section-1{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+textarea, button{
+    border: 2px solid var(--cl-1);
+    border-radius:0.5em;
+}
+textarea{
+    resize: none;
+    width: 100%;
+    max-height: 200px;
+    padding: 0.5em;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+button{
+    max-width: 7em;
+    cursor: pointer;
+}
+
+.section-2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    justify-content: center;
+}
+
+div{
+    border-radius: 0.5em;
+    width: 200px;
+    box-shadow: 0.5em 0.5em 0 0 var(--cl-1);
+
+    transition: transform 0.5s ease;
+}
+
+div > button{}
+div > button:hover{}
+
+div:hover{ /*AÑADIR QUE APAREZCAN LOS BOTONES SOLO CON HOVER*/
+    transform:translate(0,-0.25em);
+}
+
+div > header{
+    height: auto;
+    border: 2px solid var(--cl-1);
+    border-bottom: none;
+    border-radius: 0.5em 0.5em 0 0;
+    background: var(--cl-3);
+}
+
+div > article{
+    
+    height: 150px;
+    border: 2px solid var(--cl-1);
+    border-top: none;
+    border-radius: 0 0 0.5em 0.5em;
+    background: var(--cl-4);
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+div button{
+    border-color: var(--cl-2);
+}
+
+footer{
+    padding: 1em;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    background: var(--cl-2);
+    color: var(--cl-5);
+    width: 100vw;
+    max-width: 100vw;
+
+    border-top: 2px solid var(--cl-1);
+}

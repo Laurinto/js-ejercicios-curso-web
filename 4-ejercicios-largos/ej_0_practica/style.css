@@ -1,0 +1,70 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+:root {
+--color-primario: #2563eb;
+--color-exito: #15803d;
+--color-error: #b91c1c;
+--color-fondo: #f1f5f9;
+--radio: 8px;
+}
+body {
+font-family: system-ui, sans-serif;
+background: var(--color-fondo);
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 2rem;
+}
+
+.contenedor {
+background: white;
+border-radius: var(--radio);
+padding: 2.5rem;
+max-width: 480px;
+width: 100%;
+}
+h1 { font-size: 1.5rem; margin-bottom: 1.5rem; }
+.formulario { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.25rem; }
+label { font-size: 0.9rem; font-weight: 500; }
+input {
+padding: 0.6rem 0.9rem;
+border: 1.5px solid #e2e8f0;
+border-radius: var(--radio);
+font-size: 1rem;
+outline: none;
+}
+input:focus { border-color: var(--color-primario); }
+/* Clase para campo con error */
+.campo-error { border-color: var(--color-error) !important; }
+/* Mensaje de error */
+.error { font-size: 0.85rem; color: var(--color-error); }
+/* Clase para ocultar elementos */
+.oculto { display: none; }
+button {
+background: var(--color-primario);
+color: white;
+border: none;
+border-radius: var(--radio);
+padding: 0.7rem 1.5rem;
+font-size: 1rem;
+cursor: pointer;
+width: 100%;
+transition: opacity 0.2s;
+}
+button:hover { opacity: 0.88; }
+.resultado {
+margin-top: 1.25rem;
+background: #f0fdf4;
+border: 1.5px solid #86efac;
+border-radius: var(--radio);
+padding: 1rem 1.25rem;
+}
+#texto-saludo {
+color: var(--color-exito);
+font-size: 1.1rem;
+font-weight: 500;
+}

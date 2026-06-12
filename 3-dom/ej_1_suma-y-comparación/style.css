@@ -1,0 +1,96 @@
+:root{
+    --cl-1:#272727;
+    --cl-2:#ebebeb;
+    --cl-3:#a6a6a7;
+    --cl-4:#4b4b4b;
+}
+
+*{
+    font-family: Arial;
+    color:var(--cl-1);
+    
+    padding: 0;
+    margin: 0;
+
+}
+
+html{
+    background: var(--cl-2);
+    display: flex;
+    justify-content: center;
+}
+body{
+    max-width: 500px;
+    position: absolute;
+    top: 25%;
+}
+
+h1, p{font-family: "IBM Plex Mono", monospace;}
+p{font-family: "Sansation", sans-serif;}
+
+header, main{
+    display: flex;
+    justify-content: center;
+    margin: 2em 0;
+}
+
+main{
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+div{
+    margin: 1em 0;
+    max-width: 300px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+}
+
+div p {font-size: 3em;}
+input, button{
+    font-size: 1.25em;
+    min-height: 3em;
+    width: 5em;
+    text-align: center;
+}
+
+button{
+    margin: 1em 0 0;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(145deg, none, #cacaca);
+    box-shadow:
+        20px 20px 60px #bebebe,
+        -20px -20px 60px #ffffff
+    ;
+}
+
+button:hover{
+    background: linear-gradient(145deg, #cacaca, #f0f0f0)
+}
+
+#resultado:empty{
+    all: unset;
+}
+
+#resultado, input{
+    border: none;
+    border-radius: 1.5em;
+    box-shadow:
+        inset 20px 20px 60px #cccccc,
+        inset -20px -20px 60px #ffffff
+        ;
+}
+
+#resultado{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1em;
+    padding: 1em;
+    width: auto;
+    gap: 0.5em;
+}
+
